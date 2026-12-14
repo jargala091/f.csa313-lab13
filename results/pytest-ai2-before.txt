@@ -1,0 +1,300 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.13.18, pytest-8.4.2, pluggy-1.7.0 -- /Users/oyunjargal/Documents/Projects/ПХ-ийн чанарын баталгаа ба тест/lab13-autogen/venv/bin/python
+cachedir: .pytest_cache
+hypothesis profile 'default'
+rootdir: /Users/oyunjargal/Documents/Projects/ПХ-ийн чанарын баталгаа ба тест/lab13-autogen
+configfile: pyproject.toml
+plugins: platformdirs-4.14.10, cov-7.1.0, hypothesis-6.170.36
+collecting ... collected 107 items
+
+tests_ai2/test_calc.py::test_letter_grade_valid[100-A] PASSED            [  0%]
+tests_ai2/test_calc.py::test_letter_grade_valid[99.99-A] PASSED          [  1%]
+tests_ai2/test_calc.py::test_letter_grade_valid[95-A] PASSED             [  2%]
+tests_ai2/test_calc.py::test_letter_grade_valid[90-A] PASSED             [  3%]
+tests_ai2/test_calc.py::test_letter_grade_valid[89.99-B] PASSED          [  4%]
+tests_ai2/test_calc.py::test_letter_grade_valid[85-B] PASSED             [  5%]
+tests_ai2/test_calc.py::test_letter_grade_valid[80-B] PASSED             [  6%]
+tests_ai2/test_calc.py::test_letter_grade_valid[79.99-C] PASSED          [  7%]
+tests_ai2/test_calc.py::test_letter_grade_valid[75-C] PASSED             [  8%]
+tests_ai2/test_calc.py::test_letter_grade_valid[70-C] PASSED             [  9%]
+tests_ai2/test_calc.py::test_letter_grade_valid[69.99-D] PASSED          [ 10%]
+tests_ai2/test_calc.py::test_letter_grade_valid[65-D] PASSED             [ 11%]
+tests_ai2/test_calc.py::test_letter_grade_valid[60-D] PASSED             [ 12%]
+tests_ai2/test_calc.py::test_letter_grade_valid[59.99-F] PASSED          [ 13%]
+tests_ai2/test_calc.py::test_letter_grade_valid[30-F] PASSED             [ 14%]
+tests_ai2/test_calc.py::test_letter_grade_valid[0.01-F] PASSED           [ 14%]
+tests_ai2/test_calc.py::test_letter_grade_valid[0-F] PASSED              [ 15%]
+tests_ai2/test_calc.py::test_letter_grade_out_of_range_raises[-0.01] PASSED [ 16%]
+tests_ai2/test_calc.py::test_letter_grade_out_of_range_raises[-1] PASSED [ 17%]
+tests_ai2/test_calc.py::test_letter_grade_out_of_range_raises[-100] PASSED [ 18%]
+tests_ai2/test_calc.py::test_letter_grade_out_of_range_raises[100.01] PASSED [ 19%]
+tests_ai2/test_calc.py::test_letter_grade_out_of_range_raises[101] PASSED [ 20%]
+tests_ai2/test_calc.py::test_letter_grade_out_of_range_raises[1000] PASSED [ 21%]
+tests_ai2/test_calc.py::test_gpa_valid[scores0-4.0] PASSED               [ 22%]
+tests_ai2/test_calc.py::test_gpa_valid[scores1-4.0] PASSED               [ 23%]
+tests_ai2/test_calc.py::test_gpa_valid[scores2-3.0] PASSED               [ 24%]
+tests_ai2/test_calc.py::test_gpa_valid[scores3-3.0] PASSED               [ 25%]
+tests_ai2/test_calc.py::test_gpa_valid[scores4-2.0] PASSED               [ 26%]
+tests_ai2/test_calc.py::test_gpa_valid[scores5-2.0] PASSED               [ 27%]
+tests_ai2/test_calc.py::test_gpa_valid[scores6-1.0] PASSED               [ 28%]
+tests_ai2/test_calc.py::test_gpa_valid[scores7-1.0] PASSED               [ 28%]
+tests_ai2/test_calc.py::test_gpa_valid[scores8-0.0] PASSED               [ 29%]
+tests_ai2/test_calc.py::test_gpa_valid[scores9-0.0] PASSED               [ 30%]
+tests_ai2/test_calc.py::test_gpa_valid[scores10-2.0] PASSED              [ 31%]
+tests_ai2/test_calc.py::test_gpa_valid[scores11-3.5] PASSED              [ 32%]
+tests_ai2/test_calc.py::test_gpa_valid[scores12-4.0] PASSED              [ 33%]
+tests_ai2/test_calc.py::test_gpa_valid[scores13-0.0] PASSED              [ 34%]
+tests_ai2/test_calc.py::test_gpa_valid[scores14-2.0] PASSED              [ 35%]
+tests_ai2/test_calc.py::test_gpa_valid[scores15-2.0] PASSED              [ 36%]
+tests_ai2/test_calc.py::test_gpa_empty_raises[scores0] PASSED            [ 37%]
+tests_ai2/test_calc.py::test_gpa_empty_raises[scores1] PASSED            [ 38%]
+tests_ai2/test_calc.py::test_gpa_invalid_score_raises[scores0] PASSED    [ 39%]
+tests_ai2/test_calc.py::test_gpa_invalid_score_raises[scores1] PASSED    [ 40%]
+tests_ai2/test_calc.py::test_gpa_invalid_score_raises[scores2] PASSED    [ 41%]
+tests_ai2/test_calc.py::test_gpa_invalid_score_raises[scores3] PASSED    [ 42%]
+tests_ai2/test_calc.py::test_scholarship_no_violation[4.0-15-100] PASSED [ 42%]
+tests_ai2/test_calc.py::test_scholarship_no_violation[3.8-15-100] PASSED [ 43%]
+tests_ai2/test_calc.py::test_scholarship_no_violation[3.8-30-100] PASSED [ 44%]
+tests_ai2/test_calc.py::test_scholarship_no_violation[3.8-14-70] PASSED  [ 45%]
+tests_ai2/test_calc.py::test_scholarship_no_violation[4.0-12-70] PASSED  [ 46%]
+tests_ai2/test_calc.py::test_scholarship_no_violation[3.79-15-70] PASSED [ 47%]
+tests_ai2/test_calc.py::test_scholarship_no_violation[3.4-12-70] PASSED  [ 48%]
+tests_ai2/test_calc.py::test_scholarship_no_violation[3.4-20-70] PASSED  [ 49%]
+tests_ai2/test_calc.py::test_scholarship_no_violation[3.4-11-50] PASSED  [ 50%]
+tests_ai2/test_calc.py::test_scholarship_no_violation[4.0-11-50] PASSED  [ 51%]
+tests_ai2/test_calc.py::test_scholarship_no_violation[4.0-0-50] PASSED   [ 52%]
+tests_ai2/test_calc.py::test_scholarship_no_violation[3.39-12-50] PASSED [ 53%]
+tests_ai2/test_calc.py::test_scholarship_no_violation[3.0-0-50] PASSED   [ 54%]
+tests_ai2/test_calc.py::test_scholarship_no_violation[3.0-100-50] PASSED [ 55%]
+tests_ai2/test_calc.py::test_scholarship_no_violation[2.99-15-0] PASSED  [ 56%]
+tests_ai2/test_calc.py::test_scholarship_no_violation[0.0-0-0] PASSED    [ 57%]
+tests_ai2/test_calc.py::test_scholarship_no_violation[2.0-20-0] PASSED   [ 57%]
+tests_ai2/test_calc.py::test_scholarship_violation_returns_zero[4.0-15] PASSED [ 58%]
+tests_ai2/test_calc.py::test_scholarship_violation_returns_zero[3.8-15] PASSED [ 59%]
+tests_ai2/test_calc.py::test_scholarship_violation_returns_zero[3.4-12] PASSED [ 60%]
+tests_ai2/test_calc.py::test_scholarship_violation_returns_zero[3.0-0] PASSED [ 61%]
+tests_ai2/test_calc.py::test_scholarship_violation_returns_zero[0.0-0] PASSED [ 62%]
+tests_ai2/test_calc.py::test_scholarship_violation_returns_zero[2.5-10] PASSED [ 63%]
+tests_ai2/test_calc.py::test_scholarship_invalid_raises[-0.01-15-False] PASSED [ 64%]
+tests_ai2/test_calc.py::test_scholarship_invalid_raises[-1-15-False] PASSED [ 65%]
+tests_ai2/test_calc.py::test_scholarship_invalid_raises[4.01-15-False] PASSED [ 66%]
+tests_ai2/test_calc.py::test_scholarship_invalid_raises[5-15-False] PASSED [ 67%]
+tests_ai2/test_calc.py::test_scholarship_invalid_raises[3.5--1-False] PASSED [ 68%]
+tests_ai2/test_calc.py::test_scholarship_invalid_raises[3.5--0.5-False] PASSED [ 69%]
+tests_ai2/test_calc.py::test_scholarship_invalid_raises[-0.01-15-True] PASSED [ 70%]
+tests_ai2/test_calc.py::test_scholarship_invalid_raises[4.01-15-True] PASSED [ 71%]
+tests_ai2/test_calc.py::test_scholarship_invalid_raises[3.5--1-True] PASSED [ 71%]
+tests_ai2/test_calc.py::test_total_score_valid[0-0-0-0-0-0] PASSED       [ 72%]
+tests_ai2/test_calc.py::test_total_score_valid[10-40-10-10-30-100] PASSED [ 73%]
+tests_ai2/test_calc.py::test_total_score_valid[5-20-5-5-15-50] PASSED    [ 74%]
+tests_ai2/test_calc.py::test_total_score_valid[10-0-0-0-0-10] PASSED     [ 75%]
+tests_ai2/test_calc.py::test_total_score_valid[0-40-0-0-0-40] PASSED     [ 76%]
+tests_ai2/test_calc.py::test_total_score_valid[0-0-10-0-0-10] PASSED     [ 77%]
+tests_ai2/test_calc.py::test_total_score_valid[0-0-0-10-0-10] PASSED     [ 78%]
+tests_ai2/test_calc.py::test_total_score_valid[0-0-0-0-30-30] PASSED     [ 79%]
+tests_ai2/test_calc.py::test_total_score_valid[9.5-39.5-9.5-9.5-29.5-97.5] PASSED [ 80%]
+tests_ai2/test_calc.py::test_total_score_out_of_range_raises[-0.01-20-5-5-15] PASSED [ 81%]
+tests_ai2/test_calc.py::test_total_score_out_of_range_raises[10.01-20-5-5-15] PASSED [ 82%]
+tests_ai2/test_calc.py::test_total_score_out_of_range_raises[-1-20-5-5-15] PASSED [ 83%]
+tests_ai2/test_calc.py::test_total_score_out_of_range_raises[11-20-5-5-15] PASSED [ 84%]
+tests_ai2/test_calc.py::test_total_score_out_of_range_raises[5--0.01-5-5-15] PASSED [ 85%]
+tests_ai2/test_calc.py::test_total_score_out_of_range_raises[5--1-5-5-15] PASSED [ 85%]
+tests_ai2/test_calc.py::test_total_score_out_of_range_raises[5-40.01-5-5-15] FAILED [ 86%]
+tests_ai2/test_calc.py::test_total_score_out_of_range_raises[5-41-5-5-15] FAILED [ 87%]
+tests_ai2/test_calc.py::test_total_score_out_of_range_raises[5-50-5-5-15] FAILED [ 88%]
+tests_ai2/test_calc.py::test_total_score_out_of_range_raises[5-20--0.01-5-15] PASSED [ 89%]
+tests_ai2/test_calc.py::test_total_score_out_of_range_raises[5-20-10.01-5-15] PASSED [ 90%]
+tests_ai2/test_calc.py::test_total_score_out_of_range_raises[5-20-5--0.01-15] PASSED [ 91%]
+tests_ai2/test_calc.py::test_total_score_out_of_range_raises[5-20-5-10.01-15] PASSED [ 92%]
+tests_ai2/test_calc.py::test_total_score_out_of_range_raises[5-20-5-5--0.01] PASSED [ 93%]
+tests_ai2/test_calc.py::test_total_score_out_of_range_raises[5-20-5-5-30.01] PASSED [ 94%]
+tests_ai2/test_calc.py::test_total_score_out_of_range_raises[5-20-5-5-31] PASSED [ 95%]
+tests_ai2/test_calc.py::test_total_score_always_between_0_and_100[10-40-10-10-30] PASSED [ 96%]
+tests_ai2/test_calc.py::test_total_score_always_between_0_and_100[10-41-10-10-30] FAILED [ 97%]
+tests_ai2/test_calc.py::test_total_score_always_between_0_and_100[10-45-10-10-30] FAILED [ 98%]
+tests_ai2/test_calc.py::test_total_score_always_between_0_and_100[10-50-10-10-30] FAILED [ 99%]
+tests_ai2/test_calc.py::test_total_score_always_between_0_and_100[0-0-0-0-0] PASSED [100%]
+
+=================================== FAILURES ===================================
+_____________ test_total_score_out_of_range_raises[5-40.01-5-5-15] _____________
+
+att = 5, lab = 40.01, quiz1 = 5, quiz2 = 5, exam = 15
+
+    @pytest.mark.parametrize("att, lab, quiz1, quiz2, exam", [
+        # ирц 0-10
+        (-0.01, 20, 5, 5, 15),
+        (10.01, 20, 5, 5, 15),
+        (-1, 20, 5, 5, 15),
+        (11, 20, 5, 5, 15),
+        # лаб 0-40
+        (5, -0.01, 5, 5, 15),
+        (5, -1, 5, 5, 15),
+        (5, 40.01, 5, 5, 15),
+        (5, 41, 5, 5, 15),
+        (5, 50, 5, 5, 15),
+        # сорил 1: 0-10
+        (5, 20, -0.01, 5, 15),
+        (5, 20, 10.01, 5, 15),
+        # сорил 2: 0-10
+        (5, 20, 5, -0.01, 15),
+        (5, 20, 5, 10.01, 15),
+        # шалгалт 0-30
+        (5, 20, 5, 5, -0.01),
+        (5, 20, 5, 5, 30.01),
+        (5, 20, 5, 5, 31),
+    ])
+    def test_total_score_out_of_range_raises(att, lab, quiz1, quiz2, exam):
+>       with pytest.raises(ValueError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ValueError'>
+
+tests_ai2/test_calc.py:174: Failed
+______________ test_total_score_out_of_range_raises[5-41-5-5-15] _______________
+
+att = 5, lab = 41, quiz1 = 5, quiz2 = 5, exam = 15
+
+    @pytest.mark.parametrize("att, lab, quiz1, quiz2, exam", [
+        # ирц 0-10
+        (-0.01, 20, 5, 5, 15),
+        (10.01, 20, 5, 5, 15),
+        (-1, 20, 5, 5, 15),
+        (11, 20, 5, 5, 15),
+        # лаб 0-40
+        (5, -0.01, 5, 5, 15),
+        (5, -1, 5, 5, 15),
+        (5, 40.01, 5, 5, 15),
+        (5, 41, 5, 5, 15),
+        (5, 50, 5, 5, 15),
+        # сорил 1: 0-10
+        (5, 20, -0.01, 5, 15),
+        (5, 20, 10.01, 5, 15),
+        # сорил 2: 0-10
+        (5, 20, 5, -0.01, 15),
+        (5, 20, 5, 10.01, 15),
+        # шалгалт 0-30
+        (5, 20, 5, 5, -0.01),
+        (5, 20, 5, 5, 30.01),
+        (5, 20, 5, 5, 31),
+    ])
+    def test_total_score_out_of_range_raises(att, lab, quiz1, quiz2, exam):
+>       with pytest.raises(ValueError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ValueError'>
+
+tests_ai2/test_calc.py:174: Failed
+______________ test_total_score_out_of_range_raises[5-50-5-5-15] _______________
+
+att = 5, lab = 50, quiz1 = 5, quiz2 = 5, exam = 15
+
+    @pytest.mark.parametrize("att, lab, quiz1, quiz2, exam", [
+        # ирц 0-10
+        (-0.01, 20, 5, 5, 15),
+        (10.01, 20, 5, 5, 15),
+        (-1, 20, 5, 5, 15),
+        (11, 20, 5, 5, 15),
+        # лаб 0-40
+        (5, -0.01, 5, 5, 15),
+        (5, -1, 5, 5, 15),
+        (5, 40.01, 5, 5, 15),
+        (5, 41, 5, 5, 15),
+        (5, 50, 5, 5, 15),
+        # сорил 1: 0-10
+        (5, 20, -0.01, 5, 15),
+        (5, 20, 10.01, 5, 15),
+        # сорил 2: 0-10
+        (5, 20, 5, -0.01, 15),
+        (5, 20, 5, 10.01, 15),
+        # шалгалт 0-30
+        (5, 20, 5, 5, -0.01),
+        (5, 20, 5, 5, 30.01),
+        (5, 20, 5, 5, 31),
+    ])
+    def test_total_score_out_of_range_raises(att, lab, quiz1, quiz2, exam):
+>       with pytest.raises(ValueError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ValueError'>
+
+tests_ai2/test_calc.py:174: Failed
+__________ test_total_score_always_between_0_and_100[10-41-10-10-30] ___________
+
+att = 10, lab = 41, quiz1 = 10, quiz2 = 10, exam = 30
+
+    @pytest.mark.parametrize("att, lab, quiz1, quiz2, exam", [
+        (10, 40, 10, 10, 30),
+        (10, 41, 10, 10, 30),
+        (10, 45, 10, 10, 30),
+        (10, 50, 10, 10, 30),
+        (0, 0, 0, 0, 0),
+    ])
+    def test_total_score_always_between_0_and_100(att, lab, quiz1, quiz2, exam):
+        # Спецификаци: буцаах утга ҮРГЭЛЖ 0-100 хооронд.
+        # Хүчингүй оролтод ValueError гарвал зөв; утга буцаавал 0-100 дотор байх ёстой.
+        try:
+            result = total_score(att, lab, quiz1, quiz2, exam)
+        except ValueError:
+            return
+>       assert 0 <= result <= 100
+E       assert 101 <= 100
+
+tests_ai2/test_calc.py:192: AssertionError
+__________ test_total_score_always_between_0_and_100[10-45-10-10-30] ___________
+
+att = 10, lab = 45, quiz1 = 10, quiz2 = 10, exam = 30
+
+    @pytest.mark.parametrize("att, lab, quiz1, quiz2, exam", [
+        (10, 40, 10, 10, 30),
+        (10, 41, 10, 10, 30),
+        (10, 45, 10, 10, 30),
+        (10, 50, 10, 10, 30),
+        (0, 0, 0, 0, 0),
+    ])
+    def test_total_score_always_between_0_and_100(att, lab, quiz1, quiz2, exam):
+        # Спецификаци: буцаах утга ҮРГЭЛЖ 0-100 хооронд.
+        # Хүчингүй оролтод ValueError гарвал зөв; утга буцаавал 0-100 дотор байх ёстой.
+        try:
+            result = total_score(att, lab, quiz1, quiz2, exam)
+        except ValueError:
+            return
+>       assert 0 <= result <= 100
+E       assert 105 <= 100
+
+tests_ai2/test_calc.py:192: AssertionError
+__________ test_total_score_always_between_0_and_100[10-50-10-10-30] ___________
+
+att = 10, lab = 50, quiz1 = 10, quiz2 = 10, exam = 30
+
+    @pytest.mark.parametrize("att, lab, quiz1, quiz2, exam", [
+        (10, 40, 10, 10, 30),
+        (10, 41, 10, 10, 30),
+        (10, 45, 10, 10, 30),
+        (10, 50, 10, 10, 30),
+        (0, 0, 0, 0, 0),
+    ])
+    def test_total_score_always_between_0_and_100(att, lab, quiz1, quiz2, exam):
+        # Спецификаци: буцаах утга ҮРГЭЛЖ 0-100 хооронд.
+        # Хүчингүй оролтод ValueError гарвал зөв; утга буцаавал 0-100 дотор байх ёстой.
+        try:
+            result = total_score(att, lab, quiz1, quiz2, exam)
+        except ValueError:
+            return
+>       assert 0 <= result <= 100
+E       assert 110 <= 100
+
+tests_ai2/test_calc.py:192: AssertionError
+================================ tests coverage ================================
+______________ coverage: platform darwin, python 3.13.18-final-0 _______________
+
+Name      Stmts   Miss Branch BrPart  Cover   Missing
+-----------------------------------------------------
+calc.py      39      0     30      0   100%
+-----------------------------------------------------
+TOTAL        39      0     30      0   100%
+Coverage JSON written to file results/cov-ai2-before.json
+=========================== short test summary info ============================
+FAILED tests_ai2/test_calc.py::test_total_score_out_of_range_raises[5-40.01-5-5-15]
+FAILED tests_ai2/test_calc.py::test_total_score_out_of_range_raises[5-41-5-5-15]
+FAILED tests_ai2/test_calc.py::test_total_score_out_of_range_raises[5-50-5-5-15]
+FAILED tests_ai2/test_calc.py::test_total_score_always_between_0_and_100[10-41-10-10-30]
+FAILED tests_ai2/test_calc.py::test_total_score_always_between_0_and_100[10-45-10-10-30]
+FAILED tests_ai2/test_calc.py::test_total_score_always_between_0_and_100[10-50-10-10-30]
+======================== 6 failed, 101 passed in 0.20s =========================
