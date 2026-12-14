@@ -5,6 +5,107 @@ hypothesis profile 'default'
 rootdir: /Users/oyunjargal/Documents/Projects/ПХ-ийн чанарын баталгаа ба тест/lab13-autogen
 configfile: pyproject.toml
 plugins: platformdirs-4.14.10, cov-7.1.0, hypothesis-6.170.36
-collecting ... collected 0 items
+collecting ... collected 18 items
 
-============================ no tests ran in 0.14s =============================
+tests_hypothesis/test_properties.py::test_letter_grade_in_valid_set PASSED [  5%]
+tests_hypothesis/test_properties.py::test_letter_grade_monotonic PASSED  [ 11%]
+tests_hypothesis/test_properties.py::test_gpa_range PASSED               [ 16%]
+tests_hypothesis/test_properties.py::test_gpa_duplicate_scores PASSED    [ 22%]
+tests_hypothesis/test_properties.py::test_scholarship_valid_set PASSED   [ 27%]
+tests_hypothesis/test_properties.py::test_scholarship_monotonic PASSED   [ 33%]
+tests_hypothesis/test_properties.py::test_total_score_range PASSED       [ 38%]
+tests_hypothesis/test_properties.py::test_total_score_sum PASSED         [ 44%]
+tests_hypothesis/test_properties.py::test_total_score_invalid_field[below-att-10] PASSED [ 50%]
+tests_hypothesis/test_properties.py::test_total_score_invalid_field[below-lab-40] PASSED [ 55%]
+tests_hypothesis/test_properties.py::test_total_score_invalid_field[below-quiz1-10] PASSED [ 61%]
+tests_hypothesis/test_properties.py::test_total_score_invalid_field[below-quiz2-10] PASSED [ 66%]
+tests_hypothesis/test_properties.py::test_total_score_invalid_field[below-exam-30] PASSED [ 72%]
+tests_hypothesis/test_properties.py::test_total_score_invalid_field[above-att-10] PASSED [ 77%]
+tests_hypothesis/test_properties.py::test_total_score_invalid_field[above-lab-40] FAILED [ 83%]
+tests_hypothesis/test_properties.py::test_total_score_invalid_field[above-quiz1-10] PASSED [ 88%]
+tests_hypothesis/test_properties.py::test_total_score_invalid_field[above-quiz2-10] PASSED [ 94%]
+tests_hypothesis/test_properties.py::test_total_score_invalid_field[above-exam-30] PASSED [100%]
+
+=================================== FAILURES ===================================
+_________________ test_total_score_invalid_field[above-lab-40] _________________
+
+field = 'lab', limit = 40, side = 'above'
+
+    @pytest.mark.parametrize(
+>       "field, limit",
+                   ^^^^^
+        [
+            ("att", 10),
+            ("lab", 40),
+            ("quiz1", 10),
+            ("quiz2", 10),
+            ("exam", 30),
+        ]
+    )
+
+tests_hypothesis/test_properties.py:91: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+field = 'lab', limit = 40, side = 'above', att = 0, lab = 0, quiz1 = 0
+quiz2 = 0, exam = 0, offset = 1
+
+    @pytest.mark.parametrize(
+        "field, limit",
+        [
+            ("att", 10),
+            ("lab", 40),
+            ("quiz1", 10),
+            ("quiz2", 10),
+            ("exam", 30),
+        ]
+    )
+    @pytest.mark.parametrize("side", ["below", "above"])
+    @given(
+        att=st.integers(0, 10),
+        lab=st.integers(0, 40),
+        quiz1=st.integers(0, 10),
+        quiz2=st.integers(0, 10),
+        exam=st.integers(0, 30),
+        offset=st.integers(1, 1000)
+    )
+    def test_total_score_invalid_field(
+        field, limit, side, att, lab, quiz1, quiz2, exam, offset
+    ):
+        values = {
+            "att": att,
+            "lab": lab,
+            "quiz1": quiz1,
+            "quiz2": quiz2,
+            "exam": exam,
+        }
+    
+        if side == "below":
+            values[field] = -offset
+        else:
+            values[field] = limit + offset
+    
+>       with pytest.raises(ValueError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ValueError'>
+E       Failing test case: test_total_score_invalid_field(
+E           # The test always failed when commented parts were varied together.
+E           field='lab',
+E           limit=40,
+E           side='above',
+E           att=0,  # or any other generated value
+E           lab=0,  # or any other generated value
+E           quiz1=0,  # or any other generated value
+E           quiz2=0,  # or any other generated value
+E           exam=0,  # or any other generated value
+E           offset=1,
+E       )
+E       Explanation:
+E           These lines were always and only run by failing test cases:
+E               /Users/oyunjargal/Documents/Projects/ПХ-ийн чанарын баталгаа ба тест/lab13-autogen/calc.py:64
+
+tests_hypothesis/test_properties.py:125: Failed
+================================== Hypothesis ==================================
+`git apply .hypothesis/patches/2026-12-14--f4c778cf.patch` to add failing test cases to your code.
+=========================== short test summary info ============================
+FAILED tests_hypothesis/test_properties.py::test_total_score_invalid_field[above-lab-40]
+========================= 1 failed, 17 passed in 1.02s =========================
