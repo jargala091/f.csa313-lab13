@@ -1,0 +1,19 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.13.18, pytest-8.4.2, pluggy-1.7.0
+rootdir: /Users/oyunjargal/Documents/Projects/ПХ-ийн чанарын баталгаа ба тест/lab13-autogen
+configfile: pyproject.toml
+plugins: platformdirs-4.14.10, cov-7.1.0, hypothesis-6.170.36
+collected 18 items
+
+tests_hypothesis/test_properties.py ..............x...                   [100%]
+
+================================ tests coverage ================================
+______________ coverage: platform darwin, python 3.13.18-final-0 _______________
+
+Name      Stmts   Miss Branch BrPart  Cover   Missing
+-----------------------------------------------------
+calc.py      39      3     30      3    91%   24, 41, 47
+-----------------------------------------------------
+TOTAL        39      3     30      3    91%
+Coverage JSON written to file results/cov-hypothesis.json
+======================== 17 passed, 1 xfailed in 0.67s =========================

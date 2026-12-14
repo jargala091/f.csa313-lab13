@@ -1,5 +1,5 @@
 import pytest
-from hypothesis import given, strategies as st
+from hypothesis import given, example, strategies as st
 import calc
 
 
@@ -88,16 +88,34 @@ def test_total_score_sum(att, lab, quiz1, quiz2, exam):
 
 # 9. Error contract
 @pytest.mark.parametrize(
-    "field, limit",
+    "field, limit, side",
     [
-        ("att", 10),
-        ("lab", 40),
-        ("quiz1", 10),
-        ("quiz2", 10),
-        ("exam", 30),
+        ("att", 10, "below"),
+        ("lab", 40, "below"),
+        ("quiz1", 10, "below"),
+        ("quiz2", 10, "below"),
+        ("exam", 30, "below"),
+        ("att", 10, "above"),
+        pytest.param(
+            "lab", 40, "above",
+            marks=pytest.mark.xfail(
+                strict=True,
+                reason="Lab score 41 is incorrectly accepted"
+            )
+        ),
+        ("quiz1", 10, "above"),
+        ("quiz2", 10, "above"),
+        ("exam", 30, "above"),
     ]
 )
-@pytest.mark.parametrize("side", ["below", "above"])
+@example(
+    att=0,
+    lab=0,
+    quiz1=0,
+    quiz2=0,
+    exam=0,
+    offset=1
+)
 @given(
     att=st.integers(0, 10),
     lab=st.integers(0, 40),
