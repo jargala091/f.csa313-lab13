@@ -1,0 +1,63 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.13.18, pytest-8.4.2, pluggy-1.7.0 -- /Users/oyunjargal/Documents/Projects/ПХ-ийн чанарын баталгаа ба тест/lab13-autogen/venv/bin/python
+cachedir: .pytest_cache
+hypothesis profile 'default'
+rootdir: /Users/oyunjargal/Documents/Projects/ПХ-ийн чанарын баталгаа ба тест/lab13-autogen
+configfile: pyproject.toml
+plugins: platformdirs-4.14.10, cov-7.1.0, hypothesis-6.170.36
+collecting ... collected 32 items
+
+tests_ai1/test_calc.py::test_letter_grade[0-F] PASSED                    [  3%]
+tests_ai1/test_calc.py::test_letter_grade[59.99-F] PASSED                [  6%]
+tests_ai1/test_calc.py::test_letter_grade[60-D] PASSED                   [  9%]
+tests_ai1/test_calc.py::test_letter_grade[69.99-D] PASSED                [ 12%]
+tests_ai1/test_calc.py::test_letter_grade[70-C] PASSED                   [ 15%]
+tests_ai1/test_calc.py::test_letter_grade[79.99-C] PASSED                [ 18%]
+tests_ai1/test_calc.py::test_letter_grade[80-B] PASSED                   [ 21%]
+tests_ai1/test_calc.py::test_letter_grade[89.99-B] PASSED                [ 25%]
+tests_ai1/test_calc.py::test_letter_grade[90-A] PASSED                   [ 28%]
+tests_ai1/test_calc.py::test_letter_grade[100-A] PASSED                  [ 31%]
+tests_ai1/test_calc.py::test_letter_grade_invalid[-1] PASSED             [ 34%]
+tests_ai1/test_calc.py::test_letter_grade_invalid[101] PASSED            [ 37%]
+tests_ai1/test_calc.py::test_gpa[scores0-4.0] PASSED                     [ 40%]
+tests_ai1/test_calc.py::test_gpa[scores1-0.0] PASSED                     [ 43%]
+tests_ai1/test_calc.py::test_gpa[scores2-2.0] PASSED                     [ 46%]
+tests_ai1/test_calc.py::test_gpa[scores3-3.5] PASSED                     [ 50%]
+tests_ai1/test_calc.py::test_scholarship[4.0-15-False-100] PASSED        [ 53%]
+tests_ai1/test_calc.py::test_scholarship[3.8-15-False-100] PASSED        [ 56%]
+tests_ai1/test_calc.py::test_scholarship[3.4-12-False-70] PASSED         [ 59%]
+tests_ai1/test_calc.py::test_scholarship[3.0-10-False-50] PASSED         [ 62%]
+tests_ai1/test_calc.py::test_scholarship[2.9-15-False-0] PASSED          [ 65%]
+tests_ai1/test_calc.py::test_scholarship[4.0-20-True-0] PASSED           [ 68%]
+tests_ai1/test_calc.py::test_total_score[0-0-0-0-0-0] PASSED             [ 71%]
+tests_ai1/test_calc.py::test_total_score[10-40-10-10-30-100] PASSED      [ 75%]
+tests_ai1/test_calc.py::test_total_score[5-20-5-5-15-50] PASSED          [ 78%]
+tests_ai1/test_calc.py::test_total_score_invalid[-1-0-0-0-0] PASSED      [ 81%]
+tests_ai1/test_calc.py::test_total_score_invalid[11-0-0-0-0] PASSED      [ 84%]
+tests_ai1/test_calc.py::test_total_score_invalid[0--1-0-0-0] PASSED      [ 87%]
+tests_ai1/test_calc.py::test_total_score_invalid[0-0-11-0-0] PASSED      [ 90%]
+tests_ai1/test_calc.py::test_total_score_invalid[0-0-0-11-0] PASSED      [ 93%]
+tests_ai1/test_calc.py::test_total_score_invalid[0-0-0-0-31] PASSED      [ 96%]
+tests_ai1/test_calc.py::test_lab_score_above_maximum FAILED              [100%]
+
+=================================== FAILURES ===================================
+_________________________ test_lab_score_above_maximum _________________________
+
+    def test_lab_score_above_maximum():
+>       with pytest.raises(ValueError):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ValueError'>
+
+tests_ai1/test_calc.py:105: Failed
+================================ tests coverage ================================
+______________ coverage: platform darwin, python 3.13.18-final-0 _______________
+
+Name      Stmts   Miss Branch BrPart  Cover   Missing
+-----------------------------------------------------
+calc.py      39      2     30      2    94%   41, 47
+-----------------------------------------------------
+TOTAL        39      2     30      2    94%
+Coverage JSON written to file results/cov-ai1-before.json
+=========================== short test summary info ============================
+FAILED tests_ai1/test_calc.py::test_lab_score_above_maximum - Failed: DID NOT...
+========================= 1 failed, 31 passed in 0.23s =========================

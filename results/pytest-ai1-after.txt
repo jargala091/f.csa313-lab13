@@ -1,0 +1,56 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.13.18, pytest-8.4.2, pluggy-1.7.0 -- /Users/oyunjargal/Documents/Projects/ПХ-ийн чанарын баталгаа ба тест/lab13-autogen/venv/bin/python
+cachedir: .pytest_cache
+hypothesis profile 'default'
+rootdir: /Users/oyunjargal/Documents/Projects/ПХ-ийн чанарын баталгаа ба тест/lab13-autogen
+configfile: pyproject.toml
+plugins: platformdirs-4.14.10, cov-7.1.0, hypothesis-6.170.36
+collecting ... collected 36 items
+
+tests_ai1/test_calc.py::test_letter_grade[0-F] PASSED                    [  2%]
+tests_ai1/test_calc.py::test_letter_grade[59.99-F] PASSED                [  5%]
+tests_ai1/test_calc.py::test_letter_grade[60-D] PASSED                   [  8%]
+tests_ai1/test_calc.py::test_letter_grade[69.99-D] PASSED                [ 11%]
+tests_ai1/test_calc.py::test_letter_grade[70-C] PASSED                   [ 13%]
+tests_ai1/test_calc.py::test_letter_grade[79.99-C] PASSED                [ 16%]
+tests_ai1/test_calc.py::test_letter_grade[80-B] PASSED                   [ 19%]
+tests_ai1/test_calc.py::test_letter_grade[89.99-B] PASSED                [ 22%]
+tests_ai1/test_calc.py::test_letter_grade[90-A] PASSED                   [ 25%]
+tests_ai1/test_calc.py::test_letter_grade[100-A] PASSED                  [ 27%]
+tests_ai1/test_calc.py::test_letter_grade_invalid[-1] PASSED             [ 30%]
+tests_ai1/test_calc.py::test_letter_grade_invalid[101] PASSED            [ 33%]
+tests_ai1/test_calc.py::test_gpa[scores0-4.0] PASSED                     [ 36%]
+tests_ai1/test_calc.py::test_gpa[scores1-0.0] PASSED                     [ 38%]
+tests_ai1/test_calc.py::test_gpa[scores2-2.0] PASSED                     [ 41%]
+tests_ai1/test_calc.py::test_gpa[scores3-3.5] PASSED                     [ 44%]
+tests_ai1/test_calc.py::test_scholarship[4.0-15-False-100] PASSED        [ 47%]
+tests_ai1/test_calc.py::test_scholarship[3.8-15-False-100] PASSED        [ 50%]
+tests_ai1/test_calc.py::test_scholarship[3.4-12-False-70] PASSED         [ 52%]
+tests_ai1/test_calc.py::test_scholarship[3.0-10-False-50] PASSED         [ 55%]
+tests_ai1/test_calc.py::test_scholarship[2.9-15-False-0] PASSED          [ 58%]
+tests_ai1/test_calc.py::test_scholarship[4.0-20-True-0] PASSED           [ 61%]
+tests_ai1/test_calc.py::test_total_score[0-0-0-0-0-0] PASSED             [ 63%]
+tests_ai1/test_calc.py::test_total_score[10-40-10-10-30-100] PASSED      [ 66%]
+tests_ai1/test_calc.py::test_total_score[5-20-5-5-15-50] PASSED          [ 69%]
+tests_ai1/test_calc.py::test_total_score_invalid[-1-0-0-0-0] PASSED      [ 72%]
+tests_ai1/test_calc.py::test_total_score_invalid[11-0-0-0-0] PASSED      [ 75%]
+tests_ai1/test_calc.py::test_total_score_invalid[0--1-0-0-0] PASSED      [ 77%]
+tests_ai1/test_calc.py::test_total_score_invalid[0-0-11-0-0] PASSED      [ 80%]
+tests_ai1/test_calc.py::test_total_score_invalid[0-0-0-11-0] PASSED      [ 83%]
+tests_ai1/test_calc.py::test_total_score_invalid[0-0-0-0-31] PASSED      [ 86%]
+tests_ai1/test_calc.py::test_lab_score_above_maximum XFAIL (Lab scor...) [ 88%]
+tests_ai1/test_calc.py::test_gpa_empty_scores PASSED                     [ 91%]
+tests_ai1/test_calc.py::test_scholarship_invalid_input[-0.1-15] PASSED   [ 94%]
+tests_ai1/test_calc.py::test_scholarship_invalid_input[4.1-15] PASSED    [ 97%]
+tests_ai1/test_calc.py::test_scholarship_invalid_input[3.5--1] PASSED    [100%]
+
+================================ tests coverage ================================
+______________ coverage: platform darwin, python 3.13.18-final-0 _______________
+
+Name      Stmts   Miss Branch BrPart  Cover   Missing
+-----------------------------------------------------
+calc.py      39      0     30      0   100%
+-----------------------------------------------------
+TOTAL        39      0     30      0   100%
+Coverage JSON written to file results/cov-ai1-after.json
+======================== 35 passed, 1 xfailed in 0.11s =========================
