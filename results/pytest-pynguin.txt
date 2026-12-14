@@ -1,0 +1,19 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.13.18, pytest-8.4.2, pluggy-1.7.0
+rootdir: /Users/oyunjargal/Documents/Projects/ПХ-ийн чанарын баталгаа ба тест/lab13-autogen
+configfile: pyproject.toml
+plugins: platformdirs-4.14.10, cov-7.1.0, hypothesis-6.170.36
+collected 27 items
+
+tests_pynguin/test_calc.py .x........x................                   [100%]
+
+================================ tests coverage ================================
+______________ coverage: platform darwin, python 3.13.18-final-0 _______________
+
+Name      Stmts   Miss Branch BrPart  Cover   Missing
+-----------------------------------------------------
+calc.py      39      2     30      2    94%   51, 53
+-----------------------------------------------------
+TOTAL        39      2     30      2    94%
+Coverage JSON written to file results/cov-pynguin.json
+======================== 25 passed, 2 xfailed in 0.73s =========================
